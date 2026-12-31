@@ -56,6 +56,7 @@ platform.
 - [Micropython for FreeDOS](https://github.com/pohmelie/micropython-freedos) - FreeDOS ad-hoc module for [micropython](https://github.com/micropython/micropython).
 - [perldos](https://perldoc.perl.org/perldos) - Perl for DOS.
 - [PythonD](http://www.caddit.net/pythond/) - Python for DOS, including multi-threading, networking and OpenGL.
+- [SLED](https://sled.neocities.org) - A Schemy LISP for DOS (16-bit real mode, includes character mode graphics).
 
 ## Tutorials and programming resources
 
